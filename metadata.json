@@ -1,0 +1,6 @@
+{
+  "name": "Bhopal Smart Traffic Control",
+  "description": "AI-powered administrative dashboard for city-wide traffic monitoring, vehicle detection, and signal optimization using Gemini AI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
